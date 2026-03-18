@@ -1,0 +1,15 @@
+/Users/burble/Desktop/Ahmad/C#/month2/week2/exam/Infrasstructure/bin/Debug/net10.0/Infrasstructure.deps.json
+/Users/burble/Desktop/Ahmad/C#/month2/week2/exam/Infrasstructure/bin/Debug/net10.0/Infrasstructure.dll
+/Users/burble/Desktop/Ahmad/C#/month2/week2/exam/Infrasstructure/bin/Debug/net10.0/Infrasstructure.pdb
+/Users/burble/Desktop/Ahmad/C#/month2/week2/exam/Infrasstructure/bin/Debug/net10.0/Domain.dll
+/Users/burble/Desktop/Ahmad/C#/month2/week2/exam/Infrasstructure/bin/Debug/net10.0/Domain.pdb
+/Users/burble/Desktop/Ahmad/C#/month2/week2/exam/Infrasstructure/obj/Debug/net10.0/Infrasstructure.csproj.AssemblyReference.cache
+/Users/burble/Desktop/Ahmad/C#/month2/week2/exam/Infrasstructure/obj/Debug/net10.0/Infrasstructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/burble/Desktop/Ahmad/C#/month2/week2/exam/Infrasstructure/obj/Debug/net10.0/Infrasstructure.AssemblyInfoInputs.cache
+/Users/burble/Desktop/Ahmad/C#/month2/week2/exam/Infrasstructure/obj/Debug/net10.0/Infrasstructure.AssemblyInfo.cs
+/Users/burble/Desktop/Ahmad/C#/month2/week2/exam/Infrasstructure/obj/Debug/net10.0/Infrasstructure.csproj.CoreCompileInputs.cache
+/Users/burble/Desktop/Ahmad/C#/month2/week2/exam/Infrasstructure/obj/Debug/net10.0/Infrasst.B24E0F36.Up2Date
+/Users/burble/Desktop/Ahmad/C#/month2/week2/exam/Infrasstructure/obj/Debug/net10.0/Infrasstructure.dll
+/Users/burble/Desktop/Ahmad/C#/month2/week2/exam/Infrasstructure/obj/Debug/net10.0/refint/Infrasstructure.dll
+/Users/burble/Desktop/Ahmad/C#/month2/week2/exam/Infrasstructure/obj/Debug/net10.0/Infrasstructure.pdb
+/Users/burble/Desktop/Ahmad/C#/month2/week2/exam/Infrasstructure/obj/Debug/net10.0/ref/Infrasstructure.dll
